@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thumbnail List Component</title>
+  <link rel="stylesheet" href="task.css" />
+  <link
+          rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+  />
+</head>
+<body>
+<div class="list-wrapper">
+  <div class="list-header">
+    <div>
+      <h1>Mission Feed</h1>
+      <p>Recent discoveries from the Nebula archive</p>
+    </div>
+    <button class="list-header__btn">View All</button>
+  </div>
+
+  <ul class="list">
+    <li class="list-item">
+      <div class="list-item__image">
+        <img
+                src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?auto=format&fit=crop&w=300&q=80"
+                alt="Purple galaxy"
+        />
+      </div>
+      <div class="list-item__content">
+        <div class="list-item__top">
+          <h4>Andromeda Signal</h4>
+          <span class="badge">New</span>
+        </div>
+        <p>High-energy cosmic activity detected near the outer rim.</p>
+        <div class="list-item__meta">
+          <span><i class="fa fa-clock-o" aria-hidden="true"></i> 2 hours ago</span>
+          <span><i class="fa fa-star-o" aria-hidden="true"></i> Priority</span>
+        </div>
+      </div>
+    </li>
+
+    <li class="list-item">
+      <div class="list-item__image">
+        <img
+                src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=300&q=80"
+                alt="Planet surface"
+        />
+      </div>
+      <div class="list-item__content">
+        <div class="list-item__top">
+          <h4>Crimson Planet Survey</h4>
+          <span class="badge">Live</span>
+        </div>
+        <p>Terrain scans reveal unusual mineral formations and ice traces.</p>
+        <div class="list-item__meta">
+          <span><i class="fa fa-clock-o" aria-hidden="true"></i> 5 hours ago</span>
+          <span><i class="fa fa-map-marker" aria-hidden="true"></i> Sector 9</span>
+        </div>
+      </div>
+    </li>
+
+    <li class="list-item">
+      <div class="list-item__image">
+        <img
+                src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=300&q=80"
+                alt="Astronaut in space"
+        />
+      </div>
+      <div class="list-item__content">
+        <div class="list-item__top">
+          <h4>Explorer Log 042</h4>
+          <span class="badge">Saved</span>
+        </div>
+        <p>Manual observation notes from the latest orbital mission.</p>
+        <div class="list-item__meta">
+          <span><i class="fa fa-clock-o" aria-hidden="true"></i> Yesterday</span>
+          <span><i class="fa fa-file-text-o" aria-hidden="true"></i> Archive</span>
+        </div>
+      </div>
+    </li>
+
+    <li class="list-item">
+      <div class="list-item__image">
+        <img
+                src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=300&q=80"
+                alt="Blue nebula"
+        />
+      </div>
+      <div class="list-item__content">
+        <div class="list-item__top">
+          <h4>Blue Nebula Drift</h4>
+          <span class="badge">Alert</span>
+        </div>
+        <p>Movement patterns suggest a fast-changing gaseous structure.</p>
+        <div class="list-item__meta">
+          <span><i class="fa fa-clock-o" aria-hidden="true"></i> 2 days ago</span>
+          <span><i class="fa fa-bolt" aria-hidden="true"></i> Unstable</span>
+        </div>
+      </div>
+    </li>
+  </ul>
+</div>
+</body>
+</html>
